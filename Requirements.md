@@ -1,4 +1,4 @@
-### 1. The clients can register in the application: email, user, password
+### 1. The clients can register in the application: user, password
 
 ### 2. The application will be implemented with SQL Server. 
 
